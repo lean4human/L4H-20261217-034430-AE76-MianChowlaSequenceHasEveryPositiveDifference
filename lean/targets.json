@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-034430-AE76-MianChowlaSequenceHasEveryPositiveDifference",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "32b128f7d928478a1373e81a0e165a1881b588669c08c72ae0a33e0c36f25b6d",
+      "source": {
+        "revision": "1de5d9e987e0f1910f9d7bf95b89350297029697",
+        "path": "README.md",
+        "sha256": "2636bf2ddd3ad891b15432fee9523b25adeb6a876e04d099fb748ffff6e48556",
+        "authors": [
+          "T. F. Bloom"
+        ],
+        "locator": "Erdős Problems #340, index note immediately below the main statement, the sentence beginning “It may be true that all or almost all integers are in”. This target is the “all” alternative.",
+        "prior_credit": "T. F. Bloom is credited for the index entry. The first proposer and proposal year of this precise question are unverified. Erdős and Graham give the greedy construction and ask which differences occur, specifically mentioning 22 and positive density. The Formal Conjectures Authors record the index wording in the docstrings of their finite-exception and density-zero-exception variants."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every positive integer occur as a difference of two terms of the Mian–Chowla sequence? Writing $A$ for its set of terms, the question is whether\n\n$$\\forall d\\in\\mathbb{Z}_{>0},\\ \\exists a,b\\in A,\\quad a+d=b.$$\n\nThis is equivalent to $A-A=\\mathbb{Z}$ with subtraction in the integers. Zero is $1-1$, and swapping the two terms changes the sign of a difference.",
+          "title": "Does every positive integer occur as a difference of two terms of the Mian–Chowla sequence?",
+          "value": "The target asks whether each positive integer occurs somewhere as a difference. A single missing positive difference would refute it. This question also determines whether the signed difference set covers every integer."
+        },
+        "zh": {
+          "statement": "每个正整数都能表示成 Mian–Chowla 序列中两项之差吗？记该序列的项所组成的集合为 $A$，问下式是否成立。\n\n$$\\forall d\\in\\mathbb{Z}_{>0},\\ \\exists a,b\\in A,\\quad a+d=b.$$\n\n这等价于在整数中取差时有 $A-A=\\mathbb{Z}$。零可写成 $1-1$，交换两项就得到相反数。",
+          "title": "每个正整数都是 Mian–Chowla 序列的两项之差吗？",
+          "value": "形式化目标要求每个正整数都在序列中某处出现为两项之差。只要找出一个始终不出现的正差，就可否证命题。这个命题也决定带符号的差集是否覆盖全体整数。"
+        }
+      }
+    }
+  }
 }
